@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>معرض مشاريع تحليل البيانات</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background-color: #f8f9fa;
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+        }
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            background: #1e293b;
+            color: #fff;
+            border-radius: 12px;
+            margin-bottom: 30px;
+        }
+        header h1 {
+            font-size: 2.2rem;
+            margin-bottom: 10px;
+        }
+        header p {
+            color: #94a3b8;
+            font-size: 1.1rem;
+        }
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 25px;
+        }
+        .card {
+            background: #fff;
+            border-radius: 12px;
+            padding: 25px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            border: 1px solid #e2e8f0;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px rgba(0,0,0,0.1);
+        }
+        .card h3 {
+            color: #0f172a;
+            margin-bottom: 10px;
+            font-size: 1.3rem;
+        }
+        .card p {
+            color: #64748b;
+            font-size: 0.95rem;
+            margin-bottom: 15px;
+        }
+        .tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 20px;
+        }
+        .tag {
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: bold;
+        }
+        /* ألوان الأدوات المختلفة */
+        .tag-powerbi { background-color: #fef08a; color: #854d0e; }
+        .tag-python  { background-color: #dbeafe; color: #1e40af; }
+        .tag-sql     { background-color: #fce7f3; color: #9d174d; }
+        .tag-excel   { background-color: #dcfce7; color: #166534; }
+        .tag-tableau { background-color: #ffedd5; color: #9a3412; }
+
+        .btn {
+            display: inline-block;
+            text-align: center;
+            background-color: #2563eb;
+            color: #fff;
+            padding: 10px 18px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: background 0.2s;
+        }
+        .btn:hover {
+            background-color: #1d4ed8;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>معرض مشاريع تحليل البيانات</h1>
+        <p>استكشاف وتحليل البيانات واتخاذ القرارات باستخدام أدوات متنوعة</p>
+    </header>
+
+    <div class="grid">
+
+        <!-- مشروع 1: Power BI -->
+        <div class="card">
+            <div>
+                <h3>لوحة قياس مبيعات المتاجر</h3>
+                <p>تطوير لوحة تفاعلية لتحليل المبيعات الشهرية وسلوك العملاء وتحديد المنتجات الأكثر ربحية.</p>
+                <div class="tags">
+                    <span class="tag tag-powerbi">Power BI</span>
+                    <span class="tag tag-excel">DAX</span>
+                </div>
+            </div>
+            <a href="#" class="btn">عرض التقرير التفاعلي</a>
+        </div>
+
+        <!-- مشروع 2: Python & Machine Learning -->
+        <div class="card">
+            <div>
+                <h3>تحليل والتنبؤ بمغادرة العملاء</h3>
+                <p>تنظيف البيانات واستكشاف الأنماط (EDA) وبناء نموذج للتحليل التنبؤي لمعرفة أسباب ترك العملاء للخدمة.</p>
+                <div class="tags">
+                    <span class="tag tag-python">Python</span>
+                    <span class="tag tag-python">Pandas</span>
+                    <span class="tag tag-python">Scikit-Learn</span>
+                </div>
+            </div>
+            <a href="#" class="btn">عرض Notebook على GitHub</a>
+        </div>
+
+        <!-- مشروع 3: SQL & Database Analysis -->
+        <div class="card">
+            <div>
+                <h3>تحليل البيانات المتقدم باستخدام SQL</h3>
+                <p>كتابة استعلامات معقدة باستخدام CTEs و Window Functions لاستخراج مؤشرات الأداء الحيوية (KPIs) للشركة.</p>
+                <div class="tags">
+                    <span class="tag tag-sql">SQL Server</span>
+                    <span class="tag tag-sql">Relational DB</span>
+                </div>
+            </div>
+            <a href="#" class="btn">عرض الكود والشرح</a>
+        </div>
+
+        <!-- مشروع 4: Excel Dashboard -->
+        <div class="card">
+            <div>
+                <h3>لوحة متابعة الأداء المالي</h3>
+                <p>تصميم لوحة ديناميكية باستخدام الجداول المحورية (Pivot Tables) والصيغ المتقدمة للتحليل المالي السريع.</p>
+                <div class="tags">
+                    <span class="tag tag-excel">Excel</span>
+                    <span class="tag tag-excel">Pivot Tables</span>
+                </div>
+            </div>
+            <a href="#" class="btn">تحميل / عرض الملف</a>
+        </div>
+
+        <!-- مشروع 5: Tableau / Integrated Project -->
+        <div class="card">
+            <div>
+                <h3>تحليل سلوك المستخدمين والتفاعل</h3>
+                <p>دمج البيانات من مصادر متعددة وتحليلها بصرياً لبناء لوحة تحكم سهلة القراءة للإدارة التنفيذية.</p>
+                <div class="tags">
+                    <span class="tag tag-tableau">Tableau</span>
+                    <span class="tag tag-sql">SQL</span>
+                </div>
+            </div>
+            <a href="#" class="btn">عرض اللوحة على Tableau Public</a>
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>
